@@ -1,0 +1,17 @@
+{
+  "name": "noryxdlc-login-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node login-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "postgres": "^3.4.5"
+  },
+  "optionalDependencies": {
+    "bcryptjs": "^2.4.3"
+  }
+}
